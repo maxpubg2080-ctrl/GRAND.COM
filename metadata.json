@@ -1,0 +1,6 @@
+{
+  "name": "Grand Turan Travel & Tour",
+  "description": "Multilingual international travel and pilgrimage platform for Grand Turan — Hajj, Umrah, Turkey, Egypt, and Dubai tours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

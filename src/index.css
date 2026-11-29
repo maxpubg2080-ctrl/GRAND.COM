@@ -1,0 +1,78 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  html[lang="ar"] {
+    font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), color 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+}
+
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+html[lang="ar"] .font-display {
+  font-family: 'Cairo', Georgia, serif;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Fazo (Space) Appearance Mode */
+html.space,
+html.space body {
+  background-color: #030816;
+}
+
+html.space #gt-app-shell {
+  background-color: transparent;
+}
+
+html.space main > section:not(#home):not(#contact),
+html.space footer {
+  background-color: rgba(4, 10, 26, 0.72) !important;
+  backdrop-filter: blur(8px);
+}
+
+html.space main > section:nth-of-type(even):not(#home):not(#contact) {
+  background-color: rgba(8, 17, 40, 0.72) !important;
+}
+
+/* Custom user-chosen background color override ("Edit" menu) */
+html.has-custom-bg,
+html.has-custom-bg body,
+html.has-custom-bg #gt-app-shell {
+  background-color: var(--site-custom-bg) !important;
+}
+
+html.has-custom-bg main > section:not(#home):not(#contact),
+html.has-custom-bg footer {
+  background-color: color-mix(in srgb, var(--site-custom-bg) 90%, transparent) !important;
+}
+
+html.has-custom-bg main > section#offers,
+html.has-custom-bg main > section#visa,
+html.has-custom-bg main > section#reviews {
+  background-color: color-mix(in srgb, var(--site-custom-bg) 82%, rgba(128, 128, 128, 0.08)) !important;
+}

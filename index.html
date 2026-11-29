@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="uz" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grand Turan Travel &amp; Tour — Tur paketlar, Turkiya, Dubay, Misr va 21 davlat viza xizmatlari</title>
+    <meta
+      name="description"
+      content="Grand Turan Travel & Tour — Turkiya, Dubay, Misr va 12+ xalqaro davlat bo'ylab tur paketlar, Misr vizasi va Qohiraga chaqiruv qog'ozi, hamda 21 davlat uchun viza xizmatlari. Toshkent va Andijondan jo'nash."
+    />
+    <link rel="canonical" href="https://grandturan.com/" />
+    <link rel="icon" type="image/png" href="./assets/aistudio/image_67ebdf4d.png" />
+
+    <!-- OpenGraph -->
+    <meta property="og:title" content="Grand Turan Travel & Tour — Xalqaro tur paketlar va viza xizmatlari" />
+    <meta
+      property="og:description"
+      content="Tur paketlar, Turkiya, Dubay, Misr (viza va Qohira chaqiruv qog'ozi) hamda 21 davlat viza xizmatlari. Toshkent va Andijondan jo'nash."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://grandturan.com/" />
+    <meta property="og:image" content="https://grandturan.com/assets/aistudio/banner-image_df41e7a7.jpg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Grand Turan Travel & Tour" />
+    <meta
+      name="twitter:description"
+      content="Xalqaro tur paketlar, Turkiya, Dubay, Misr va 21 davlat viza xizmatlari."
+    />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data: TravelAgency -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TravelAgency",
+        "name": "Grand Turan Travel & Tour",
+        "url": "https://grandturan.com/",
+        "logo": "https://grandturan.com/assets/aistudio/image_67ebdf4d.png",
+        "description": "International travel agency offering Tour Packages across 12+ destinations, Turkey, Dubai, and Egypt tours, Cairo invitation & visa services, and visa support across 21 countries from Tashkent and Andijan.",
+        "telephone": ["+998773291000", "+998910731000", "+998773935757", "+998773491000"],
+        "sameAs": [
+          "https://t.me/grandturan_tour",
+          "https://t.me/Aviakassa_GrandTuran",
+          "https://t.me/GrandTuran_visa",
+          "https://www.instagram.com/grandturan_travel?jplx=aWdpaDNzOXQ2cjlk"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme or RTL flash before React hydration -->
+    <script>
+      (function () {
+        try {
+          var customBg = localStorage.getItem('grandturan_bg_color');
+          var savedTheme = localStorage.getItem('grandturan_theme');
+          if (savedTheme === 'space') {
+            document.documentElement.classList.add('dark', 'space');
+          } else if (savedTheme === 'dark') {
+            document.documentElement.classList.add('dark');
+          }
+          if (customBg && /^#[0-9a-fA-F]{6}$/.test(customBg)) {
+            document.documentElement.classList.add('has-custom-bg');
+            document.documentElement.style.setProperty('--site-custom-bg', customBg);
+          }
+          var savedLang = localStorage.getItem('grandturan_lang');
+          if (savedLang === 'ar') {
+            document.documentElement.lang = 'ar';
+            document.documentElement.dir = 'rtl';
+          } else if (savedLang === 'ru' || savedLang === 'en' || savedLang === 'uz') {
+            document.documentElement.lang = savedLang;
+            document.documentElement.dir = 'ltr';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-white text-slate-900 dark:bg-[#07111F] dark:text-slate-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
